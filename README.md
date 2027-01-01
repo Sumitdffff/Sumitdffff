@@ -1,83 +1,100 @@
-# 👋 Hi, I'm Sumit Bhadane
+<div align="center">
 
-### 💻 Java Developer | Full Stack Developer | Software Engineer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sumit%20Bhadane&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60&descSize=20" width="100%" alt="Sumit Bhadane - Full Stack Developer" />
 
-Passionate Computer Science Engineering student who loves building practical applications, exploring new technologies, and solving real-world problems through code.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;React+%7C+Node.js+%7C+Spring+Boot;Building+dynamic+web+applications;Always+learning+new+technologies" alt="Typing animation" />
 
-- 🔭 Currently working on Java and Full Stack Development.
-- 🌱 Learning Java, React.js and Backend Development.
-- 💡 Interested in Software Development, Web Development and Problem Solving.
-- 🚀 Always exploring new technologies and building projects.
-- 🤝 Open to learning, collaboration and exciting opportunities.
+<br/>
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sumit-bhadane-08634434a)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sumitbhadane381@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sumitdffff)
 
-## 🛠️ Tech Stack & Skills
-
-### 💻 Programming Languages
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,python,js,html,css](https://skillicons.dev/icons?i=java,python,js,html,css)" /> \</p>
-
-### 🌐 Web Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,tailwind](https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,tailwind)" />
-\</p>
-
-### 🗄️ Database & Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,eclipse](https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,eclipse)" />
-\</p>
+</div>
 
 ---
 
-## 🚀 My Projects
+## 👨‍💻 About Me
 
-Here are some of the projects I have worked on:
+I'm a detail-oriented **Full Stack Developer** who enjoys turning ideas into working web applications, from clean, responsive interfaces to reliable backends and REST APIs.
 
-| #  | Project                                        | Description                                        | Technology        |
-| -- | ---------------------------------------------- | -------------------------------------------------- | ----------------- |
-| 01 | [ScanToSheet](https://github.com/Sumitdffff)   | Convert images into Excel files                    | Python            |
-| 02 | [MyBank Pro](https://github.com/Sumitdffff)    | Java-based Bank Management System                  | Java, MySQL       |
-| 03 | [TextAlarm](https://github.com/Sumitdffff)     | Unique alarm application with text-based dismissal | Java              |
-| 04 | [TechQuiz](https://github.com/Sumitdffff)      | Interactive Java Swing Quiz Application            | Java              |
-| 05 | [TouristTravel](https://github.com/Sumitdffff) | Travel booking and management application          | Java              |
-| 06 | [Snake Game](https://github.com/Sumitdffff)    | Classic Snake Game                                 | Java Swing        |
-| 07 | [Block Certify](https://github.com/Sumitdffff) | Blockchain-based certificate verification          | Blockchain, React |
-| 08 | [BlockTrack](https://github.com/Sumitdffff)    | Blockchain-based finance tracker                   | Python            |
-| 09 | [DealHunt](https://github.com/Sumitdffff)      | E-commerce clothing website                        | React, Node.js    |
-| 10 | [VOGUEVA](https://github.com/Sumitdffff)       | Interactive fashion and model gallery              | React.js          |
-| 11 | [ClassIQ](https://github.com/Sumitdffff)       | Automated college timetable generator              | Python, Flask     |
-| 12 | [ShopSight](https://github.com/Sumitdffff)     | Data analytics and business dashboard              | Python            |
-| 13 | [UrbanRide](https://github.com/Sumitdffff)     | Modern ride-booking web application                | React.js          |
+- 🎓 B.Tech in **Computer Engineering**, A. C. Patil College of Engineering, Navi Mumbai
+- 💼 Full stack internship experience at **Codec Technologies** (MERN)
+- 🧠 Strong in problem solving, teamwork and communication
+- 🚀 Looking for opportunities to contribute and grow as a developer
+- 🗣️ I speak English, Hindi and Marathi
 
 ---
 
-## 📊 GitHub Statistics
+## 🛠️ Tech Stack
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Sumitdffff&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Sumitdffff\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sumitdffff&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sumitdffff\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<div align="center">
 
-\<p align="center">   \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Sumitdffff&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Sumitdffff\&theme=tokyonight\&hide_border=true)" /> \</p>
+**Languages & Frontend**
+
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,nextjs,tailwind" alt="Java, Python, JavaScript, HTML, CSS, React, Next.js, Tailwind CSS" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,flask,mongodb,mysql" alt="Spring, Node.js, Express, Flask, MongoDB, MySQL" />
+
+**Tools & Deployment**
+
+<img src="https://skillicons.dev/icons?i=git,github,netlify,vercel" alt="Git, GitHub, Netlify, Vercel" />
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+</div>
 
 ---
 
-## 🐍 Contribution Activity
+## 🚀 Featured Projects
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/Sumitdffff/Sumitdffff/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Sumitdffff/Sumitdffff/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake Animation" /> \</p>
+### 🛒 DealHunt: E-commerce Web Application
+A responsive online store with product management, plus authentication, product data and order management powered by Wix Headless.
+
+`React` `Next.js` `Tailwind CSS` `Wix Headless`
+
+### 📄 Scan to Sheet: Image to Excel Converter
+Upload an image, extract the table and generate an Excel file, with file validation and controlled downloads.
+
+`Flask` `Python` `HTML` `CSS`
 
 ---
 
-## 🤝 Connect With Me
+## 💼 Experience
 
-\<p align="left">   \<a href="[https://github.com/Sumitdffff](https://github.com/Sumitdffff)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/sumit-bhadane-08634434a](https://www.linkedin.com/in/sumit-bhadane-08634434a)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+### Full Stack Web Development Intern · Codec Technologies
+
+- Built responsive interfaces with React, Flexbox and Grid
+- Developed RESTful APIs with Node.js and Express.js
+- Performed CRUD operations using MongoDB and Mongoose
+- Connected frontend and backend using Axios / Fetch
+- Implemented JWT authentication
+- Deployed applications to Netlify, Vercel and backend hosting platforms
+- Collaborated using Git and GitHub
 
 ---
 
-### 💬 Developer Quote
+## 📊 GitHub Activity
 
-> "First, solve the problem. Then, write the code."
+<div align="center">
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile! ⭐
-\</p>
+<img src="https://streak-stats.demolab.com?user=Sumitdffff&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Let's Connect
+
+I'm open to developer roles and collaborations. Feel free to reach out!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="" />
+
+</div>
