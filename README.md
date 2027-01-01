@@ -79,15 +79,7 @@ Upload an image, extract the table and generate an Excel file, with file validat
 
 ---
 
-## 📊 GitHub Activity
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Sumitdffff&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
----
 
 <div align="center">
 
